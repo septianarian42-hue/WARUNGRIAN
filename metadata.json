@@ -1,0 +1,6 @@
+{
+  "name": "WarungKu — Warung Sembako Digital",
+  "description": "Platform katalog dan pemesanan sembako digital untuk UMKM warung sembako dengan pengelolaan produk, stok, pesanan, dan laporan transaksi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
